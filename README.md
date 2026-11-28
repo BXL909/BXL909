@@ -8,7 +8,7 @@
 📃 9 Pages - https://9pages.btcdir.org/  
 📰 The Orange Signal - https://theorangesignal.btcdir.org  
 🐝 BTC Phoebe - https://phoebe.btcdir.org  
-🌊 BTC Tides - https://btctides.btcdir.org
+🌊 BTC Tides - https://btctides.btcdir.org  
 🕹️ Hashteroids - https://hashteroids.btcdir.org  
 🕹️ Hashteroids 2 - https://hashteroids2.btcdir.org  
 🕹️ ASIC Lander - https://asiclander.btcdir.org  
